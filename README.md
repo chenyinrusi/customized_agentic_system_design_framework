@@ -61,4 +61,6 @@ This framework is the design companion to the full reference implementation:
 
 ## License
 
-MIT
+[PolyForm Noncommercial License 1.0.0](LICENSE). Free for personal, educational, research, and other noncommercial use. **Commercial use requires a paid license** — contact the maintainer (GitHub [@chenyinrusi](https://github.com/chenyinrusi)) to arrange one.
+
+Versions released before 2026-11-28 keep their original license.
